@@ -7,7 +7,6 @@
     "dev": "rsbuild dev",
     "build": "rsbuild build",
     "preview": "rsbuild preview",
-    "start:api": "node server/mock-api.js"
   },
   "dependencies": {
     "@emotion/react": "^11.11.1",

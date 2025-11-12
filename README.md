@@ -33,12 +33,7 @@ npm install
 
 ### Development
 
-1. Start the mock API server (in one terminal):
-```bash
-npm run start:api
-```
-
-2. Start the development server (in another terminal):
+1. Start the development server:
 ```bash
 npm run dev
 ```
